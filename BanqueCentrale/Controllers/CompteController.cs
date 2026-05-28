@@ -25,9 +25,6 @@ namespace BanqueCentrale.Controllers
         [HttpPost]
         public async Task<ActionResult<List<Compte>>> Ajout(Compte cpte)
         {
-            //_cnx.comptes.Add(cpte);
-            //await _cnx.SaveChangesAsync();
-            //return Ok(await _cnx.clients.ToListAsync());
 
             if (cpte.client != null)
             {
